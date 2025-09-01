@@ -8,6 +8,6 @@ Welcome to the Test-Doe wiki!
     <h1>Hello World from GitHub Actions!</h1>
     <p>This site was deployed automatically. 🚀</p>
     <!-- This link is broken on purpose to make the test fail later -->
-    <a href="/nonexistent-page.html">Check out this page</a>
+   <a href="https://github.com">Check out GitHub</a>
 </body>
 </html>
